@@ -1,1 +1,100 @@
-
+@vb9721175-prog ➜ ~/testozov2 $ history
+    1  ls
+    2  cd
+    3  mkdir
+    4  mkdir test
+    5  cd
+    6  mkdir test
+    7  cd test
+    8  ls test
+    9  cd
+   10  mkdir test2
+   11  cd test2
+   12  touch test
+   13  mv test2/text test2/textSIT
+   14  touch test
+   15  mv test2/text test2/textSIT
+   16  mv test/text test/textSIT
+   17  mv test2/text test/textSIT
+   18  cd test
+   19  clear
+   20  pwd
+   21  cd home
+   22  cd
+   23  elasr
+   24  clear
+   25  cd
+   26  clear
+   27  pwd
+   28  pwd man
+   29  cd man
+   30  man cd
+   31  man ls
+   32  cd
+   33  man mkdir
+   34  mkdir testozov
+   35  ls
+   36  cd testozov/
+   37  cd
+   38  cd testozov
+   39  ls
+   40  cd
+   41  mkdir testozov2
+   42  ls
+   43  touch testozov/ text
+   44  ls
+   45  rm test
+   46  ls
+   47  rm test2
+   48  rmdir test
+   49  ls
+   50  rmdir test2
+   51  cd test2
+   52  ls
+   53  rm test
+   54  ls
+   55  cd
+   56  rmdir test2
+   57  ls
+   58  testozov ls
+   59  cd testozov
+   60  ls
+   61  touch testozov/ text
+   62  ls
+   63  cd
+   64  ls
+   65  rm text
+   66  ls
+   67  cd testozov2
+   68  touch text
+   69  ls
+   70  cd
+   71  ls
+   72  testozov2
+   73  cd testozov 2
+   74  cd testozov2
+   75  mv text textSIT
+   76  ls
+   77  cp textSIT copy.txt
+   78  ls
+   79  ln copy.txt link
+   80  ls
+   81  ln -s copy.txt simlink
+   82  ls
+   83  ls - la
+   84  cd
+   85  ls -la
+   86  cd testozov2
+   87  ls
+   88  clear
+   89  cd
+   90  ls
+   91  testozov
+   92  clear 
+   93  cd testozov
+   94  ls
+   95  cd
+   96  cd testozov2
+   97  ls
+   98  history
+@vb9721175-prog ➜ ~/testozov2 $ 
